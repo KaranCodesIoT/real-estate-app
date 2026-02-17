@@ -1,0 +1,6 @@
+POST http://localhost:5000/ai/generate-job
+Content-Type: application/json
+
+{
+  "prompt": "Need contractor for 2BHK home renovation"
+}

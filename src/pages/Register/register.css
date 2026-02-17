@@ -1,0 +1,21 @@
+.register-page {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://images.unsplash.com/photo-1503387762-592deb58ef4e")
+    center/cover no-repeat;
+}
+
+.register-card {
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  width: 400px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.register-btn {
+  padding: 12px;
+  font-weight: 600;
+}

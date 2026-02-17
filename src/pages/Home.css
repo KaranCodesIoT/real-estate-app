@@ -1,0 +1,33 @@
+
+.hero-section {
+  height: 80vh;
+  background: linear-gradient(
+      rgba(11, 22, 48, 0.7),
+      rgba(11, 22, 48, 0.7)
+    ),
+    url("https://images.unsplash.com/photo-1503387762-592deb58ef4e");
+  background-size: cover;
+  background-position: center;
+}
+
+.search-section {
+  background-color: #f5f5f5;
+}
+.service-card {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+.service-card {
+  transition: 0.3s;
+  border-radius: 12px;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+  background-color: #f8f9fa;
+}

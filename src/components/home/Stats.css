@@ -1,0 +1,9 @@
+.stats-section {
+  background: #0d1b2a;
+  color: white;
+  padding: 40px 0;
+}
+
+.stats-section h2 {
+  font-weight: 700;
+}

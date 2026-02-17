@@ -1,0 +1,19 @@
+.how-section {
+  background: #f8f9fa;
+}
+
+.how-card {
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.how-card:hover {
+  transform: translateY(-6px);
+}
+
+.how-icon {
+  font-size: 40px;
+  color: #f59e0b;
+}
